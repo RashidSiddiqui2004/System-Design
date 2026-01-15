@@ -1,0 +1,75 @@
+http://localhost:8080/RollCallKNC/rest/service/submitAdmissionFormArray
+(
+    [course] => 6
+    [salutation] => Ms.
+    [firstName] => Sofiya
+    [lastName] => Siddiqui
+    [middleName] => 
+    [gender] => Female
+    [dob] => 2007-07-24
+    [personalEmail] => sofiya.nk2023@gmail.com
+    [aadharNo] => 490774417943
+    [passPortNo] => 
+    [admissionCriteria] => Unreserved
+    [subCategory] => 
+    [subCategoryPercent] => 
+    [religion] => Muslim
+    [country] => 
+    [state] => Delhi
+    [familyIncome] => 5-8 lakh
+    [mobile] => 8860672356
+    [photo] => https://www.knc.mobiquel.com/smartprof/file_uploads/admission-form/310bb4948756417d9aaf0d1393c3e67d.jpeg
+    [feeReceipt] => https://www.knc.mobiquel.com/smartprof/file_uploads/admission-form/a7d4c6aa2eab762d2950da439dbb3d40.pdf
+    [paymentMode] => 
+    [transactionId] => 623496, 753321
+    [transDate] => 
+    [feeAmount] => 18,150
+    [admissionDate] => 2025-07-29
+    [sign] => https://www.knc.mobiquel.com/smartprof/file_uploads/admission-form/2d6529d42ba7052185afceaa0eb8a616.jpeg
+    [parentSign] => https://www.knc.mobiquel.com/smartprof/file_uploads/admission-form/3ed76ce8fbfbc0d2c014003b9eaa1984.jpeg
+    [additionalCategory] => 
+    [parentName] => 
+    [parentMobile] => 
+    [guardianName] => Ajmal Ali Siddiqui
+    [guardianMobile] => 9711308599
+    [address] => H No - 387, First Floor, Back Side, Kakrola Housing Complex, Kakrola
+    [bloodGroup] => O
+    [pincode] => 110078
+    [antiRaggingUndertaking] => 
+    [fatherName] => Ajmal Ali Siddiqui
+    [fatherOccupation] => Manager
+    [fatherMobile] => 9711308599
+    [motherName] => Hashira Siddiqui
+    [motherOccupation] => Other
+    [motherMobile] => 9654420805
+    [permanentAddress] => Village - Imilia, Post - Shikarpur, P.S. - Maharajganj, District - Maharajganj
+    [hindiStudiedTill] => Class 10
+    [professionSpecifyFather] => 
+    [professionSpecifyMother] => Homemaker
+    [pwbdSubcategoryDetail] => 
+    [nsoNssNcc] => GREEN BEANS
+    [class12Marksheet] => https://www.knc.mobiquel.com/smartprof/file_uploads/admission-form/826a955d0f0f6e85e82bf5601fa89f91.jpeg
+    [underTakingForm] => https://www.knc.mobiquel.com/smartprof/file_uploads/admission-form/24df86e401b33f093f867a750de68a42.pdf
+    [cancelCheque] => https://www.knc.mobiquel.com/smartprof/file_uploads/admission-form/0383c529e3bd55b2d5c8fb6d2a18a18d.pdf
+    [marksObtained] => 377
+    [totalMarks] => 400
+    [ecaSportsCategory] => 
+    [board] => Indian
+    [ecaUndertaking] => 
+    [sportsUndertaking] => 
+    [alternateEmail] => siddiqui.1981@gmail.com
+    [permanentCountry] => INDIA
+    [permanentState] => Uttar Pradesh
+    [permanentPincode] => 273302
+    [cuetScore] => 770
+    [designationMother] => Homemaker
+    [designationFather] => 
+    [cuetApplicationNo] => 253510225287
+    [pwbdSubcategory] => 
+)
+stdClass Object
+(
+    [responseObject] => 48
+    [errorCode] => 0
+    [errorMessage] => Student Details record added successfully!
+)

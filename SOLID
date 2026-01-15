@@ -1,0 +1,30 @@
+---Problems---
+
+Maintainability
+Readability
+Bugs introduced -> in debugging
+
+---Solution---
+
+S - Single Responsibility Pattern (SRP)
+I - Open-Close Principle
+L - Liskov Substitution Principle (LSP)
+I - Interface Segregation Principle (ISP)
+D - Dependency Inversion Principle
+
+
+What is Abstract class / Interface?
+Interface acts as a contract between a client and a class.
+In Interface, we mark methods as virtual -> only declaration -> no definition
+Client is unaware of the internal implementation of any function.
+
+
+LSP --
+Subclasses should be substitutable for their base classes.
+Subclass kabhi bhi parent class ko narrow down nahi krna chahiye.
+
+Agar client base class use kr rha hai, to yadi ham uski jagah child class se replace krde,
+to application should not break.
+
+parent class - m1(), m2()
+child class - m1(), m2(), m3(), ... (always extends parent/base class)
